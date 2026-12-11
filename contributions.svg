@@ -1,0 +1,72 @@
+<svg width="820" height="210" viewBox="0 0 820 210" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 400 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .label { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .muted { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #848d97; }
+  </style>
+
+  <!-- Main Background -->
+  <rect width="820" height="210" fill="#0d1117" rx="6" />
+
+  <!-- Header Text -->
+  <text x="16" y="28" class="title">15,012 contributions in 2026</text>
+
+  <!-- Graph Container Border -->
+  <rect x="16" y="40" width="788" height="154" rx="6" ry="6" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Month Labels -->
+  <text x="58" y="59" class="label">Jan</text>
+  <text x="128" y="59" class="label">Feb</text>
+  <text x="184" y="59" class="label">Mar</text>
+  <text x="254" y="59" class="label">Apr</text>
+  <text x="310" y="59" class="label">May</text>
+  <text x="380" y="59" class="label">Jun</text>
+  <text x="436" y="59" class="label">Jul</text>
+  <text x="492" y="59" class="label">Aug</text>
+  <text x="562" y="59" class="label">Sep</text>
+  <text x="618" y="59" class="label">Oct</text>
+  <text x="674" y="59" class="label">Nov</text>
+  <text x="744" y="59" class="label">Dec</text>
+
+  <!-- Day Labels -->
+  <text x="28" y="89" class="label">Mon</text>
+  <text x="28" y="117" class="label">Wed</text>
+  <text x="28" y="145" class="label">Fri</text>
+
+  <!-- Contribution Grid -->
+  <g id="grid">
+    <!-- Week 1 (Jan 2026 starts Thursday) -->
+    <rect x="58" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="58" y="136" width="10" height="10" rx="2" fill="#26a641"/><rect x="58" y="150" width="10" height="10" rx="2" fill="#0e4429"/>
+    <!-- Week 2 -->
+    <rect x="72" y="66" width="10" height="10" rx="2" fill="#0e4429"/><rect x="72" y="80" width="10" height="10" rx="2" fill="#0e4429"/><rect x="72" y="94" width="10" height="10" rx="2" fill="#0e4429"/><rect x="72" y="108" width="10" height="10" rx="2" fill="#161b22"/><rect x="72" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="72" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="72" y="150" width="10" height="10" rx="2" fill="#161b22"/>
+    <!-- Week 3 -->
+    <rect x="86" y="66" width="10" height="10" rx="2" fill="#0e4429"/><rect x="86" y="80" width="10" height="10" rx="2" fill="#006d32"/><rect x="86" y="94" width="10" height="10" rx="2" fill="#0e4429"/><rect x="86" y="108" width="10" height="10" rx="2" fill="#006d32"/><rect x="86" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="86" y="136" width="10" height="10" rx="2" fill="#26a641"/><rect x="86" y="150" width="10" height="10" rx="2" fill="#0e4429"/>
+    <!-- Week 4 -->
+    <rect x="100" y="66" width="10" height="10" rx="2" fill="#0e4429"/><rect x="100" y="80" width="10" height="10" rx="2" fill="#006d32"/><rect x="100" y="94" width="10" height="10" rx="2" fill="#0e4429"/><rect x="100" y="108" width="10" height="10" rx="2" fill="#0e4429"/><rect x="100" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="100" y="136" width="10" height="10" rx="2" fill="#39d353"/><rect x="100" y="150" width="10" height="10" rx="2" fill="#161b22"/>
+    <!-- Week 5 -->
+    <rect x="114" y="66" width="10" height="10" rx="2" fill="#26a641"/><rect x="114" y="80" width="10" height="10" rx="2" fill="#006d32"/><rect x="114" y="94" width="10" height="10" rx="2" fill="#0e4429"/><rect x="114" y="108" width="10" height="10" rx="2" fill="#161b22"/><rect x="114" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="114" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="114" y="150" width="10" height="10" rx="2" fill="#0e4429"/>
+    <!-- Week 6 (Feb) -->
+    <rect x="128" y="66" width="10" height="10" rx="2" fill="#26a641"/><rect x="128" y="80" width="10" height="10" rx="2" fill="#006d32"/><rect x="128" y="94" width="10" height="10" rx="2" fill="#006d32"/><rect x="128" y="108" width="10" height="10" rx="2" fill="#26a641"/><rect x="128" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="128" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="128" y="150" width="10" height="10" rx="2" fill="#0e4429"/>
+    <!-- Week 7 -->
+    <rect x="142" y="66" width="10" height="10" rx="2" fill="#0e4429"/><rect x="142" y="80" width="10" height="10" rx="2" fill="#161b22"/><rect x="142" y="94" width="10" height="10" rx="2" fill="#0e4429"/><rect x="142" y="108" width="10" height="10" rx="2" fill="#161b22"/><rect x="142" y="122" width="10" height="10" rx="2" fill="#006d32"/><rect x="142" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="142" y="150" width="10" height="10" rx="2" fill="#0e4429"/>
+    <!-- Week 8 -->
+    <rect x="156" y="66" width="10" height="10" rx="2" fill="#006d32"/><rect x="156" y="80" width="10" height="10" rx="2" fill="#0e4429"/><rect x="156" y="94" width="10" height="10" rx="2" fill="#0e4429"/><rect x="156" y="108" width="10" height="10" rx="2" fill="#0e4429"/><rect x="156" y="122" width="10" height="10" rx="2" fill="#006d32"/><rect x="156" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="156" y="150" width="10" height="10" rx="2" fill="#26a641"/>
+    <!-- Week 9 -->
+    <rect x="170" y="66" width="10" height="10" rx="2" fill="#0e4429"/><rect x="170" y="80" width="10" height="10" rx="2" fill="#0e4429"/><rect x="170" y="94" width="10" height="10" rx="2" fill="#161b22"/><rect x="170" y="108" width="10" height="10" rx="2" fill="#0e4429"/><rect x="170" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="170" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="170" y="150" width="10" height="10" rx="2" fill="#26a641"/>
+    <!-- Week 10 (Mar) -->
+    <rect x="184" y="66" width="10" height="10" rx="2" fill="#0e4429"/><rect x="184" y="80" width="10" height="10" rx="2" fill="#0e4429"/><rect x="184" y="94" width="10" height="10" rx="2" fill="#006d32"/><rect x="184" y="108" width="10" height="10" rx="2" fill="#0e4429"/><rect x="184" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="184" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="184" y="150" width="10" height="10" rx="2" fill="#0e4429"/>
+    <!-- Week 11 -->
+    <rect x="198" y="66" width="10" height="10" rx="2" fill="#0e4429"/><rect x="198" y="80" width="10" height="10" rx="2" fill="#006d32"/><rect x="198" y="94" width="10" height="10" rx="2" fill="#0e4429"/><rect x="198" y="108" width="10" height="10" rx="2" fill="#0e4429"/><rect x="198" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="198" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="198" y="150" width="10" height="10" rx="2" fill="#161b22"/>
+    <!-- Week 12 -->
+    <rect x="212" y="66" width="10" height="10" rx="2" fill="#161b22"/><rect x="212" y="80" width="10" height="10" rx="2" fill="#0e4429"/><rect x="212" y="94" width="10" height="10" rx="2" fill="#161b22"/><rect x="212" y="108" width="10" height="10" rx="2" fill="#26a641"/><rect x="212" y="122" width="10" height="10" rx="2" fill="#006d32"/><rect x="212" y="136" width="10" height="10" rx="2" fill="#006d32"/><rect x="212" y="150" width="10" height="10" rx="2" fill="#161b22"/>
+    <!-- Week 13 -->
+    <rect x="226" y="66" width="10" height="10" rx="2" fill="#26a641"/><rect x="226" y="80" width="10" height="10" rx="2" fill="#0e4429"/><rect x="226" y="94" width="10" height="10" rx="2" fill="#0e4429"/><rect x="226" y="108" width="10" height="10" rx="2" fill="#0e4429"/><rect x="226" y="122" width="10" height="10" rx="2" fill="#39d353"/><rect x="226" y="136" width="10" height="10" rx="2" fill="#161b22"/><rect x="226" y="150" width="10" height="10" rx="2" fill="#0e4429"/>
+    <!-- Week 14 -->
+    <rect x="240" y="66" width="10" height="10" rx="2" fill="#0e4429"/><rect x="240" y="80" width="10" height="10" rx="2" fill="#26a641"/><rect x="240" y="94" width="10" height="10" rx="2" fill="#0e4429"/><rect x="240" y="108" width="10" height="10" rx="2" fill="#0e4429"/><rect x="240" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="240" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="240" y="150" width="10" height="10" rx="2" fill="#161b22"/>
+    <!-- Week 15 (Apr) -->
+    <rect x="254" y="66" width="10" height="10" rx="2" fill="#0e4429"/><rect x="254" y="80" width="10" height="10" rx="2" fill="#0e4429"/><rect x="254" y="94" width="10" height="10" rx="2" fill="#161b22"/><rect x="254" y="108" width="10" height="10" rx="2" fill="#006d32"/><rect x="254" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="254" y="136" width="10" height="10" rx="2" fill="#006d32"/><rect x="254" y="150" width="10" height="10" rx="2" fill="#0e4429"/>
+    <!-- Week 16 -->
+    <rect x="268" y="66" width="10" height="10" rx="2" fill="#006d32"/><rect x="268" y="80" width="10" height="10" rx="2" fill="#0e4429"/><rect x="268" y="94" width="10" height="10" rx="2" fill="#26a641"/><rect x="268" y="108" width="10" height="10" rx="2" fill="#0e4429"/><rect x="268" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="268" y="136" width="10" height="10" rx="2" fill="#26a641"/><rect x="268" y="150" width="10" height="10" rx="2" fill="#26a641"/>
+    <!-- Week 17 -->
+    <rect x="282" y="66" width="10" height="10" rx="2" fill="#26a641"/><rect x="282" y="80" width="10" height="10" rx="2" fill="#0e4429"/><rect x="282" y="94" width="10" height="10" rx="2" fill="#006d32"/><rect x="282" y="108" width="10" height="10" rx="2" fill="#006d32"/><rect x="282" y="122" width="10" height="10" rx="2" fill="#0e4429"/><rect x="282" y="136" width="10" height="10" rx="2" fill="#0e4429"/><rect x="282" y="150" width="10" height="10" rx="2" fill="#0e4429"/>
+    <!-- Week 18 -->
