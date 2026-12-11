@@ -21,6 +21,6 @@ Portfolio: dhritideeppathak.42web.io
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=itzdeep2&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-markdown
+
 ![15,012 contributions in 2026](./contributions.svg)
 
