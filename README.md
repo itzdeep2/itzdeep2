@@ -123,7 +123,7 @@ I've also earned other Kaggle learning badges while exploring artificial intelli
 
 ## Beyond Coding
 
-Apart from programming, I'm interested in robotics, electronics, mathematics, space technology and music. I also play the bansuri and guitar.
+Apart from programming, I'm interested in robotics, electronics, mathematics, space technology and music. I also play the bansuri (indian classical flute) and guitar.
 
 ## Connect
 
